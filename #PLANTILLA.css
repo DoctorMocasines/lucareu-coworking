@@ -1,0 +1,15 @@
+table {
+    text-align: center;
+    margin: 0 auto ;
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+th  {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+tr {
+    background-color: rgb(168, 206, 255);
+    border: 2px solid black;
+    border-collapse: collapse;
+}
